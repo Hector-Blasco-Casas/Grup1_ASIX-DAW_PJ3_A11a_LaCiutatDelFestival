@@ -1,11 +1,96 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="icon" href="img/isotipo.png" type="image/png">
+    <link rel="stylesheet" href="estilos.css" type="text/css">
+    <title>BARCELONA - La Ciudad del Festival</title>
 </head>
 <body>
-    <p>Hola</p>
+    <header class="encabezado">
+        <a href="./index.html" class="logo">
+            <img src="./img/isotipo.png" alt="Isotipo Cronos Festival">
+            <span>CHRONOS ALPHA GUÍA CIUDAD</span>
+        </a>
+        <nav class="navegacion">
+            <ul class="navegacion_links">
+                <li><a href="index.html" class="enlace-activo">Inicio</a></li>
+                <li><a href="secciones/monumentos.html" class="enlace">Monumentos</a></li>
+                <li><a href="secciones/restaurantes.html" class="enlace">Restaurantes</a></li>
+                <li><a href="secciones/hoteles.html" class="enlace">Hoteles</a></li>
+                <li><a href="secciones/mapa_transporte.html" class="enlace">Mapa y Transporte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="portada">
+        <div class="texto">
+            <h1 class="titulo-principal">¡Bienvenido a Barcelona!</h1>
+            <p>Guía turística y de servicios para los asistentes del Chronos Festival.</p>
+        </div>
+    </section>
+
+    <section class="video">
+        <iframe width="70%" height="500" src="https://www.youtube.com/embed/FGRvP8eoPdw?si=eHto7TQdejPw86AV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <main class="contenedor_inicio">
+        <section class="intro_barcelona">
+            <h2 class="titulo-secundario">La ciudad que acoge el festival</h2>
+            <p>Nacida hace más de dos mil años como la colonia romana de Barcino, Barcelona ha evolucionado desde una próspera potencia marítima medieval hasta convertirse en un referente mundial del modernismo, el diseño y la vanguardia urbana. Tras abrirse definitivamente al Mediterráneo con los Juegos Olímpicos de 1992, la ciudad consolidó su carácter cosmopolita y su apuesta por recuperar el litoral para la ciudadanía.</p>
+            <p>El máximo exponente de esta transformación contemporánea es el Parc del Fòrum, inaugurado en 2004 con motivo del Fòrum Universal de les Cultures. Este proyecto reconvirtió una antigua zona industrial junto al mar en un espacio abierto de arquitectura futurista —presidido por su emblemática pérgola fotovoltaica y el edificio triangular de Herzog &amp; de Meuron—, consolidándose hoy como el gran epicentro de la innovación y los mayores festivales de música internacionales de Barcelona.</p>
+        </section>
+
+        <section class="tabla_secciones">
+            <article class="card-seccion">
+                <div>
+                    <a href="secciones/monumentos.html" class="card-seccion-img" alt="Ir a Monumentos">
+                        <img src="./img/inicio/SagradaFamilia.webp" alt="La Sagrada y la Familia" class="imagen">
+                    </a>
+                    <h3 class="titulo-terciario">Monumentos</h3>
+                    <p>Descubre los 5 lugares más emblemáticos de Barcelona para visitar durante el día.</p>
+                </div>
+                <a href="./secciones/monumentos.html" class="boton">Explorar Monumentos</a>
+            </article>
+            <br>
+            <article class="tarjeta_seccion">
+                <div>
+                    <a href="./secciones/restaurantes.html" class="card-seccion-img" title="Ir a Restaurantes">
+                        <img src="./img/inicio/Gastronomia.png" alt="Gastronomía y tapas en Barcelona" class="imagen">
+                    </a>
+                    <h3>Restaurantes</h3>
+                    <p>Los 9 restaurantes, bares de tapas y copas más representativos de la ciudad.</p>
+                </div>
+                <a href="secciones/restaurantes.html" class="boton">Ver Restaurantes</a>
+            </article>
+            <br>
+            <article class="tarjeta_seccion">
+                <div>
+                    <a href="./secciones/hoteles.html" class="card-seccion-img" title="Ir a Hoteles">
+                        <img src="./img/inicio/Hoteles.png" alt="Alojamiento cerca del festival" class="imagen">
+                    </a>
+                    <h3 class="titulo-terciario">Hoteles</h3>
+                    <p>Alojamientos recomendados cerca del Parc del Fòrum para descansar tras los conciertos.</p>
+                </div>
+                <a href="./secciones/hoteles.html" class="boton">Buscar Alojamiento</a>
+            </article>
+            <br>
+            <article class="tarjeta_seccion">
+                <div>
+                    <a href="./secciones/mapa_transporte.html" class="card-seccion-img" title="Ir a Mapa y Transporte">
+                        <img src="./img/inicio/Transporte.png" alt="Transporte público hacia el Parc del Fòrum" class="imagen">
+                    </a>
+                    <h3>Mapa y Transporte</h3>
+                    <p>Indicaciones, mapa interactivo y horarios de metro, tram y bus para llegar al recinto.</p>
+                </div>
+                <a href="./secciones/mapa_transporte.html" class="boton">Cómo Llegar</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="pie_pagina">
+        <p>CHRONOS ALPHA FESTIVAL &copy; 2026 - Guía Turística de Barcelona</p>
+    </footer>
 </body>
 </html>

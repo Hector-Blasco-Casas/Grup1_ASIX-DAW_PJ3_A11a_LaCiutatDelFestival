@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0A0A12;
+    color: #FFFFFF;
+    margin: 0 10%;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 16px;
+}
+
+.encabezado {
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+    margin-right: 15px;
+}
+
+.navegacion_links {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navegacion_links li {
+    margin-left: 20px;
+}
+
+.titulo-principal {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 50px;
+}
+
+.titulo-secundario {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+}
+
+.titulo-terciario {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+}
+
+.enlace {
+    text-decoration: none;
+    color: #00E8F8;
+    font-size: 16px;
+}
+
+.enlace:hover {
+    color: #FF007F;
+}
+
+.enlace-activo {
+    text-decoration: none;
+    color: #a00050;
+    font-weight: bold;
+}
+
+.boton {
+    background-color: #00E8F8;  
+    color: #000000;
+    font-family: 'Orbitron', sans-serif;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.boton:hover {
+    background-color: #FF007F;
+    color: #FFFFFF;
+}
+
+.imagen {
+    width: 50%;
+    height: auto;
+}
+
+iframe {
+    border: 0px;
+    border-radius: 10px;
+}
+
+.pie-pagina {
+    font-family: 'orbitron', sans-serif;
+    font-size: 14px;
+    text-align: center;
+}
+
+.video {
+    text-align: center;
+}
