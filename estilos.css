@@ -1,116 +1,823 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
-
-* {
-    box-sizing: border-box;
+* { /* Estilos para TODO el sitio web */
+    box-sizing: border-box; /* Incluye el padding y el borde dentro del ancho y alto total de lo que pongamos */
 }
 
-body {
-    background-color: #0A0A12;
-    color: #FFFFFF;
-    margin: 0 10%;
-    font-family: 'Rajdhani', sans-serif;
-    font-size: 16px;
+body { /* Estilos para el "body" (primera etiqueta del HTML) */
+    background-color: #0A0A12; /* Color de fondo de la página */
+    color: #FFFFFF; /* Color de la letra */
+    margin: 0; /* Margen */
+    font-family: 'Rajdhani', sans-serif; /* Letra a usar */
+    font-size: 16px; /* Tamaño de la letra */
 }
 
-.encabezado {
-    font-family: 'Orbitron', sans-serif;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 0;
+.encabezado { /* Barra de arriba con el logo y el menú */
+    font-family: 'Orbitron', sans-serif; /* Letra a usar */
+    display: flex; /* Pone el logo y el menú en la misma fila */
+    justify-content: space-between; /* Separa el logo a la izquierda y el menú a la derecha */
+    align-items: center; /* Centra todo en vertical */
+    padding: 20px 10%; /* Relleno interior (arriba/abajo y lados) */
 }
 
-.logo {
-    display: flex;
-    align-items: center;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 24px;
-    font-weight: bold;
-    text-decoration: none;
-    color: #FFFFFF;
+.logo { /* Bloque del logo y el nombre */
+    display: flex; /* Pone la imagen y el texto uno al lado del otro */
+    align-items: center; /* Centra imagen y texto en vertical */
+    font-family: 'Orbitron', sans-serif; /* Letra a usar */
+    font-size: 24px; /* Tamaño de la letra */
+    font-weight: bold; /* Letra en negrita */
+    text-decoration: none; /* Quita el subrayado del enlace */
+    color: #FFFFFF; /* Color de la letra */
 }
 
-.logo img {
-    height: 45px;
-    width: auto;
-    margin-right: 15px;
+.logo img { /* Imagen del logo */
+    height: 45px; /* Alto fijo */
+    width: auto; /* Ancho automático para no deformarla */
+    margin-right: 15px; /* Separación con el texto */
 }
 
-.navegacion_links {
-    display: flex;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+.navegacion_links { /* Lista de enlaces del menú */
+    display: flex; /* Pone los enlaces en horizontal */
+    align-items: center; /* Centra los enlaces en vertical */
+    margin: 0; /* Sin margen */
+    padding: 0; /* Sin relleno */
+    list-style: none; /* Quita los puntos de la lista */
 }
 
-.navegacion_links li {
-    margin-left: 20px;
+.navegacion_links li { /* Cada opción del menú */
+    margin-left: 20px; /* Separación a la izquierda entre enlaces */
 }
 
-.titulo-principal {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 50px;
+.titulo-principal { /* Estilo para títulos grandes (h1) */
+    font-family: 'Orbitron', sans-serif; /* Letra a usar */
+    font-size: 50px; /* Tamaño grande */
 }
 
-.titulo-secundario {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 30px;
+.titulo-secundario { /* Estilo para subtítulos (h2) */
+    font-family: 'Orbitron', sans-serif; /* Letra a usar */
+    font-size: 30px; /* Tamaño mediano */
 }
 
-.titulo-terciario {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 20px;
+.titulo-terciario { /* Estilo para títulos pequeños (h3) */
+    font-family: 'Orbitron', sans-serif; /* Letra a usar */
+    font-size: 20px; /* Tamaño pequeño */
 }
 
-.enlace {
-    text-decoration: none;
-    color: #00E8F8;
-    font-size: 16px;
+.enlace { /* Estilo normal para los enlaces */
+    text-decoration: none; /* Quita el subrayado */
+    color: #00E8F8; /* Color azul neón */
+    font-size: 16px; /* Tamaño de la letra */
 }
 
-.enlace:hover {
-    color: #FF007F;
+.enlace:hover { /* Cuando pasamos el ratón por encima de un enlace */
+    color: #FF007F; /* Cambia a rosa */
 }
 
-.enlace-activo {
-    text-decoration: none;
-    color: #a00050;
-    font-weight: bold;
+.enlace-activo { /* Enlace de la página en la que estamos */
+    text-decoration: none; /* Quita el subrayado */
+    color: #a00050; /* Color rosa oscuro */
+    font-weight: bold; /* Letra en negrita */
 }
 
-.boton {
-    background-color: #00E8F8;  
-    color: #000000;
-    font-family: 'Orbitron', sans-serif;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    text-decoration: none;
+.boton { /* Estilo para los botones */
+    background-color: #00E8F8; /* Color de fondo azul neón */
+    color: #000000; /* Color de la letra negra */
+    font-family: 'Orbitron', sans-serif; /* Letra a usar */
+    padding: 10px 20px; /* Relleno interior del botón */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Esquinas redondeadas */
+    text-decoration: none; /* Quita el subrayado si es un enlace */
+    display: inline-block; /* Para que respete el ancho y el padding */
+    text-align: center; /* Centra el texto */
 }
 
-.boton:hover {
-    background-color: #FF007F;
-    color: #FFFFFF;
+.boton:hover { /* Cuando pasamos el ratón por un botón */
+    background-color: #FF007F; /* Fondo rosa */
+    color: #FFFFFF; /* Texto blanco */
 }
 
-.imagen {
-    width: 50%;
-    height: auto;
+.imagen { /* Clase general para imágenes */
+    width: 50%; /* Ocupa la mitad del ancho */
+    height: auto; /* Alto proporcional */
 }
 
-iframe {
-    border: 0px;
-    border-radius: 10px;
+iframe { /* Estilos para los vídeos y mapas incrustados */
+    border: 0px; /* Sin borde */
+    border-radius: 10px; /* Esquinas redondeadas */
 }
 
-.pie-pagina {
-    font-family: 'orbitron', sans-serif;
-    font-size: 14px;
-    text-align: center;
+.pie-pagina { /* Pie de página (footer) */
+    font-family: 'Orbitron', sans-serif; /* Letra a usar */
+    font-size: 14px; /* Tamaño de la letra */
+    text-align: center; /* Texto centrado */
+    padding: 25px 10%; /* Relleno interior */
 }
 
-.video {
-    text-align: center;
+/* Héctor Blasco Casas */
+
+.portada { /* Imagen grande de portada de inicio */
+    width: 100%; /* Ocupa todo el ancho de la pantalla */
+    height: 450px; /* Alto de la portada */
+    background-image: url('./img/transporte/PaseosForum.png'); /* Imagen de fondo */
+    background-size: cover; /* Cubre todo el espacio sin deformarse */
+    background-position: center; /* Centra la imagen de fondo */
+    display: flex; /* Activamos flexbox */
+    justify-content: center; /* Centra el cuadro en horizontal */
+    align-items: center; /* Centra el cuadro en vertical */
+    text-align: center; /* Centra el texto */
+    padding: 20px; /* Relleno interior para móvil */
+}
+
+.portada .texto { /* Recuadro del título encima de la portada */
+    background-color: #0A0A12; /* Color de fondo oscuro */
+    padding: 25px 35px; /* Relleno interior */
+    border: 1px solid #00E8F8; /* Borde fino azul */
+    border-radius: 10px; /* Esquinas redondeadas */
+    max-width: 750px; /* Ancho máximo */
+}
+
+.portada .texto .titulo-principal { /* Título de la portada */
+    margin: 0 0 10px 0; /* Solo margen abajo */
+}
+
+.portada .texto p { /* Frase debajo del título de la portada */
+    margin: 0; /* Sin margen */
+    font-size: 20px; /* Tamaño de la letra */
+}
+
+.contenedor_inicio { /* Bloque principal de la página de inicio */
+    width: 80%; /* Ocupa el 80% de la pantalla */
+    margin: 0 auto; /* Lo centra horizontalmente */
+    padding: 35px 0; /* Espacio arriba y abajo */
+}
+
+.intro_barcelona { /* Bloque de texto de bienvenida */
+    margin-bottom: 35px; /* Separación abajo */
+}
+
+.intro_barcelona .titulo-secundario { /* Título de bienvenida */
+    margin-top: 0; /* Sin margen arriba */
+}
+
+.intro_barcelona p { /* Párrafos de bienvenida */
+    font-size: 17px; /* Tamaño de la letra */
+    line-height: 1.6; /* Espacio entre líneas */
+}
+
+.video { /* Bloque del vídeo de YouTube */
+    text-align: center; /* Centra el vídeo y el título */
+    margin-bottom: 40px; /* Separación abajo */
+}
+
+.video iframe { /* Tamaño del reproductor de YouTube */
+    width: 80%; /* Ancho respecto a su bloque */
+    height: 450px; /* Alto del vídeo */
+}
+
+.tabla_secciones { /* Contenedor de las 4 tarjetas de inicio */
+    display: flex; /* Las pone una al lado de la otra */
+    flex-wrap: wrap; /* Si no caben, bajan a la siguiente fila */
+    justify-content: space-between; /* Reparte el espacio entre ellas */
+}
+
+.tarjeta_seccion { /* Cada tarjeta de enlace en inicio */
+    width: 23%; /* 4 tarjetas por fila en ordenador */
+    background-color: #161622; /* Fondo oscuro */
+    border: 2px solid #00E8F8; /* Borde azul */
+    border-radius: 10px; /* Esquinas redondeadas */
+    padding: 15px; /* Relleno interior */
+    margin-bottom: 25px; /* Separación abajo */
+    display: flex; /* Flexbox para ordenar dentro */
+    flex-direction: column; /* Elementos uno debajo del otro */
+    justify-content: space-between; /* Deja el botón siempre abajo */
+}
+
+.tarjeta_seccion_img { /* Enlace que envuelve la foto de la tarjeta */
+    display: block; /* Se comporta como una caja */
+    width: 100%; /* Ocupa todo el ancho */
+    height: 160px; /* Alto fijo */
+    overflow: hidden; /* Oculta lo que sobresalga */
+    border-radius: 6px; /* Esquinas redondeadas */
+}
+
+.tarjeta_seccion_img img { /* Foto dentro de la tarjeta */
+    width: 100%; /* Todo el ancho */
+    height: 100%; /* Todo el alto */
+    object-fit: cover; /* Rellena el hueco sin deformarse */
+    display: block; /* Quita el espacio raro de abajo de las imágenes */
+}
+
+.tarjeta_seccion .titulo-terciario { /* Título dentro de la tarjeta */
+    margin: 15px 0 8px 0; /* Separación arriba y abajo */
+}
+
+.tarjeta_seccion p { /* Descripción dentro de la tarjeta */
+    margin: 0 0 15px 0; /* Margen solo abajo */
+    font-size: 15px; /* Tamaño de la letra */
+    line-height: 1.4; /* Espacio entre líneas */
+}
+
+@media (max-width: 992px) { /* Ajustes para tablet */
+    .encabezado { /* Cambia la cabecera a vertical */
+        flex-direction: column; /* Logo arriba, menú abajo */
+        padding: 15px 5%; /* Menos relleno en los lados */
+    }
+
+    .navegacion_links { /* Menú en tablet */
+        margin-top: 15px; /* Separación con el logo */
+        flex-wrap: wrap; /* Baja enlaces si no caben */
+        justify-content: center; /* Centra los enlaces */
+    }
+
+    .navegacion_links li { /* Cada opción del menú en tablet */
+        margin: 5px 10px; /* Espacio alrededor */
+    }
+
+    .titulo-principal { /* Título más pequeño en tablet */
+        font-size: 38px; /* Reduce tamaño de letra */
+    }
+
+    .contenedor_inicio { /* Contenedor más ancho en tablet */
+        width: 90%; /* Aprovecha mejor la pantalla */
+    }
+
+    .tarjeta_seccion { /* 2 tarjetas por fila en tablet */
+        width: 48%; /* Casi la mitad cada una */
+    }
+
+    .video iframe { /* Vídeo más grande en tablet */
+        width: 100%; /* Todo el ancho */
+        height: 360px; /* Algo más bajo */
+    }
+}
+
+@media (max-width: 768px) { /* Ajustes para móvil */
+    .logo { /* Texto del logo más pequeño */
+        font-size: 18px; /* Reduce tamaño */
+    }
+
+    .portada { /* Portada más baja en móvil */
+        height: 320px; /* Reduce la altura */
+    }
+
+    .portada .texto { /* Recuadro con menos relleno */
+        padding: 20px; /* Relleno uniforme */
+    }
+
+    .titulo-principal { /* Título más pequeño en móvil */
+        font-size: 28px; /* Reduce tamaño de letra */
+    }
+
+    .portada .texto p { /* Subtítulo de la portada en móvil */
+        font-size: 16px; /* Reduce tamaño */
+    }
+
+    .titulo-secundario { /* Subtítulos más pequeños en móvil */
+        font-size: 24px; /* Reduce tamaño */
+    }
+
+    .tarjeta_seccion { /* 1 tarjeta por fila en móvil */
+        width: 100%; /* Ocupa todo el ancho */
+    }
+
+    .video iframe { /* Vídeo adaptado al móvil */
+        width: 100%; /* Todo el ancho */
+        height: 240px; /* Alto proporcional */
+    }
+}
+
+/* Wiliam Huamani López*/
+
+.contenedor_monumentos { /* Contenedor principal de monumentos */
+    width: 80%; /* Ocupa el 80% de la pantalla */
+    margin: 0 auto; /* Centrado en la página */
+    padding: 35px 0; /* Espacio arriba y abajo */
+}
+
+.cabecera_monumentos { /* Título y subtítulo de monumentos */
+    margin-bottom: 30px; /* Separación con la primera tarjeta */
+}
+
+.cabecera_monumentos .titulo-principal { /* Título principal de monumentos */
+    margin: 0 0 8px 0; /* Solo margen abajo */
+}
+
+.cabecera_monumentos p { /* Texto de debajo del título */
+    margin: 0; /* Sin margen */
+}
+
+.tarjeta_monumento { /* Cada bloque de monumento en zig-zag */
+    display: flex; /* Foto y texto uno al lado del otro */
+    align-items: center; /* Centrados verticalmente */
+    background-color: #161622; /* Fondo oscuro */
+    border: 2px solid #00E8F8; /* Borde azul */
+    border-radius: 10px; /* Esquinas redondeadas */
+    padding: 20px; /* Relleno interior */
+    margin-bottom: 28px; /* Separación entre monumentos */
+}
+
+.tarjeta_monumento.monumento_inverso { /* Clase extra para los monumentos pares */
+    flex-direction: row-reverse; /* Da la vuelta al orden (texto izq, foto der) */
+}
+
+.tarjeta_monumento_img { /* Caja de la imagen del monumento */
+    width: 45%; /* Ocupa el 45% de la tarjeta */
+    height: 270px; /* Alto fijo */
+    overflow: hidden; /* Recorta la foto al hacer zoom */
+    border-radius: 8px; /* Esquinas redondeadas */
+}
+
+.tarjeta_monumento_img img { /* Foto del monumento */
+    width: 100%; /* Todo el ancho de la caja */
+    height: 100%; /* Todo el alto de la caja */
+    object-fit: cover; /* Ajusta la foto sin deformarla */
+    display: block; /* Quita el espacio extra inferior */
+    transition: 0.35s; /* Hace suave el efecto de zoom */
+}
+
+.tarjeta_monumento:hover .tarjeta_monumento_img img { /* Al pasar el ratón por la tarjeta */
+    transform: scale(1.08); /* Hace zoom en la imagen */
+}
+
+.info_monumento { /* Bloque de texto del monumento */
+    width: 55%; /* Ocupa el resto del ancho */
+    padding: 0 25px; /* Separación a los lados */
+}
+
+.info_monumento .titulo-secundario { /* Nombre del monumento */
+    margin: 0 0 10px 0; /* Solo margen abajo */
+}
+
+.info_monumento a { /* Enlace a la web del monumento */
+    display: inline-block; /* Permite poner margen abajo */
+    margin-bottom: 12px; /* Separación con el párrafo */
+    font-weight: bold; /* Letra en negrita */
+}
+
+.info_monumento p { /* Descripción del monumento */
+    margin: 0; /* Sin margen */
+    line-height: 1.5; /* Espacio entre líneas */
+}
+
+@media (max-width: 768px) { /* Ajustes de monumentos para móvil */
+    .contenedor_monumentos { /* Contenedor más ancho en móvil */
+        width: 90%; /* Aprovecha mejor el espacio */
+    }
+
+    .tarjeta_monumento,
+    .tarjeta_monumento.monumento_inverso { /* Todas las tarjetas en vertical en móvil */
+        flex-direction: column; /* Imagen arriba siempre y texto abajo */
+    }
+
+    .tarjeta_monumento_img { /* Foto a ancho completo en móvil */
+        width: 100%; /* Todo el ancho */
+        height: 210px; /* Un poco más baja */
+        margin-bottom: 15px; /* Separación con el texto */
+    }
+
+    .info_monumento { /* Texto a ancho completo en móvil */
+        width: 100%; /* Todo el ancho */
+        padding: 0; /* Sin relleno extra a los lados */
+    }
+}
+
+/* Raul Martín Martos */
+
+.contenedor_restaurantes { /* Contenedor principal de restaurantes */
+    width: 100%; /* Todo el ancho */
+    padding: 30px 5%; /* Relleno interior */
+}
+
+.contenedor_restaurantes .cabecera_restaurantes { /* Título de la sección */
+    text-align: center; /* Texto centrado */
+    margin-bottom: 30px; /* Separación con las tarjetas */
+}
+
+.contenedor_restaurantes .tabla_restaurantes { /* Cuadrícula de los 9 restaurantes */
+    display: flex; /* Los pone en filas */
+    flex-wrap: wrap; /* Pasan a la línea siguiente cuando no caben */
+    justify-content: space-between; /* Reparte el espacio entre tarjetas */
+}
+
+.contenedor_restaurantes .tarjeta_restaurante { /* Cada tarjeta de restaurante */
+    width: 31%; /* 3 tarjetas por fila en ordenador */
+    margin-bottom: 25px; /* Separación abajo */
+    padding: 15px; /* Relleno interior */
+    background-color: #2d2c2c; /* Fondo gris oscuro */
+    border: 2px solid #00E8F8; /* Borde azul */
+    overflow: hidden; /* Oculta lo que se salga */
+    display: flex; /* Flexbox vertical */
+    flex-direction: column; /* Texto arriba y foto abajo */
+    justify-content: space-between; /* Alinea las fotos abajo */
+}
+
+.contenedor_restaurantes .cabecera_tarjeta { /* Parte superior de la tarjeta */
+    display: flex; /* Elementos en fila */
+    justify-content: space-between; /* Separados a los extremos */
+    align-items: center; /* Centrados en vertical */
+    margin-bottom: 10px; /* Separación abajo */
+}
+
+.contenedor_restaurantes .categoria { /* Etiqueta de categoría */
+    background-color: #eeeeee; /* Fondo gris claro */
+    color: #333333; /* Texto oscuro */
+    padding: 4px 8px; /* Relleno pequeño */
+    font-size: 12px; /* Letra pequeña */
+    font-weight: bold; /* Negrita */
+}
+
+.contenedor_restaurantes .rango_precio { /* Texto del rango de precio */
+    color: #ffffff; /* Letra blanca */
+    font-size: 13px; /* Tamaño pequeño */
+    font-weight: bold; /* Negrita */
+}
+
+.contenedor_restaurantes .info_restaurante h2 { /* Nombre del restaurante */
+    margin-top: 0; /* Sin margen arriba */
+    margin-bottom: 8px; /* Margen abajo */
+    font-size: 20px; /* Tamaño de letra */
+    color: #ffffff; /* Letra blanca */
+}
+
+.contenedor_restaurantes .tipo_comida { /* Texto del tipo de comida */
+    margin-top: 0; /* Sin margen arriba */
+    margin-bottom: 10px; /* Margen abajo */
+    font-size: 14px; /* Tamaño de letra */
+    color: #ffffff; /* Letra blanca */
+}
+
+.contenedor_restaurantes .ubicacion { /* Texto de la ubicación */
+    margin-top: 0; /* Sin margen arriba */
+    margin-bottom: 12px; /* Margen abajo */
+    font-size: 13px; /* Tamaño de letra */
+    color: #ffffff; /* Letra blanca */
+}
+
+.contenedor_restaurantes .datos_restaurante { /* Fila de estrellas y precio */
+    display: flex; /* En la misma línea */
+    justify-content: space-between; /* Estrellas izquierda, precio derecha */
+    align-items: center; /* Centrados en vertical */
+    padding-top: 10px; /* Espacio arriba */
+    padding-bottom: 12px; /* Espacio abajo */
+    border-top: 1px solid #eeeeee; /* Línea separadora arriba */
+}
+
+.contenedor_restaurantes .puntuacion { /* Color de las estrellas de FontAwesome */
+    color: #f4a261; /* Amarillo/naranja */
+    font-size: 14px; /* Tamaño de los iconos */
+}
+
+.contenedor_restaurantes .nota { /* Número de la nota */
+    margin-left: 5px; /* Separación con las estrellas */
+    font-size: 13px; /* Tamaño pequeño */
+    font-weight: bold; /* Negrita */
+    color: #ffffff; /* Letra blanca */
+}
+
+.contenedor_restaurantes .precio { /* Precio aproximado */
+    font-size: 14px; /* Tamaño de letra */
+    font-weight: bold; /* Negrita */
+    color: #ffffff; /* Letra blanca */
+}
+
+.contenedor_restaurantes .tarjeta_restaurante_img { /* Caja de la foto del restaurante */
+    position: relative; /* Necesario para posicionar la etiqueta "Recomendado" encima */
+    width: 100%; /* Todo el ancho */
+    height: 190px; /* Alto fijo */
+    overflow: hidden; /* Oculta lo que sobre */
+}
+
+.contenedor_restaurantes .tarjeta_restaurante_img img { /* Foto del restaurante */
+    display: block; /* Quita el espacio de abajo */
+    width: 100%; /* Todo el ancho */
+    height: 100%; /* Todo el alto */
+    object-fit: cover; /* No deforma la foto */
+}
+
+.contenedor_restaurantes .etiqueta_recomendado { /* Etiqueta roja de la esquina */
+    position: absolute; /* Se coloca encima de la foto */
+    top: 10px; /* Separación desde arriba */
+    right: 10px; /* Separación desde la derecha */
+    background-color: #e63946; /* Fondo rojo */
+    color: #ffffff; /* Letra blanca */
+    padding: 5px 10px; /* Relleno interior */
+    font-size: 12px; /* Letra pequeña */
+    font-weight: bold; /* Negrita */
+}
+
+@media (max-width: 768px) { /* Ajustes de restaurantes para móvil */
+    .contenedor_restaurantes .tarjeta_restaurante { /* 1 tarjeta por fila */
+        width: 100%; /* Ocupa todo el ancho */
+    }
+}
+
+/* Mari Dandjinou Antia */
+
+.carrusel_hoteles { /* Sección del carrusel Bootstrap */
+    width: 100%; /* Todo el ancho de la pantalla */
+    margin-bottom: 30px; /* Separación con el título */
+}
+
+.carrusel_hoteles .carousel-item { /* Cada foto del carrusel */
+    height: 400px; /* Alto fijo */
+}
+
+.carrusel_hoteles .carousel-item img { /* Imagen dentro de cada diapositiva */
+    width: 100%; /* Todo el ancho */
+    height: 100%; /* Todo el alto */
+    object-fit: cover; /* Cubre el hueco sin deformarse */
+}
+
+.carrusel_hoteles .carousel-caption { /* Texto encima del carrusel */
+    background-color: #0A0A12; /* Fondo oscuro */
+    padding: 15px 25px; /* Relleno interior */
+    border: 1px solid #00E8F8; /* Borde azul */
+    border-radius: 10px; /* Esquinas redondeadas */
+}
+
+.cabecera_hoteles { /* Título y descripción de hoteles */
+    width: 80%; /* Ocupa el 80% de la pantalla */
+    margin: 0 auto 25px auto; /* Centrado y margen abajo */
+    text-align: center; /* Texto centrado */
+}
+
+.cabecera_hoteles .titulo-principal { /* Título principal de hoteles */
+    margin: 0 0 10px 0; /* Solo margen abajo */
+}
+
+.contenedor_hoteles { /* Contenedor de 2 columnas (barra lateral + hoteles) */
+    width: 80%; /* Ocupa el 80% */
+    margin: 0 auto; /* Centrado */
+    padding-bottom: 35px; /* Espacio abajo */
+    display: flex; /* Pone sidebar y lista lado a lado */
+    justify-content: space-between; /* Separa las dos columnas */
+    align-items: flex-start; /* Alinea arriba */
+}
+
+.sidebar_hoteles { /* Barra lateral de filtros */
+    width: 24%; /* Columna estrecha a la izquierda */
+    background-color: #161622; /* Fondo oscuro */
+    border: 2px solid #00E8F8; /* Borde azul */
+    border-radius: 10px; /* Esquinas redondeadas */
+    padding: 20px; /* Relleno interior */
+    position: sticky; /* Se queda fija al hacer scroll */
+    top: 20px; /* Separación desde arriba cuando se fija */
+}
+
+.sidebar_hoteles .titulo-terciario { /* Título "Filtros" */
+    margin-top: 0; /* Sin margen arriba */
+    margin-bottom: 15px; /* Margen abajo */
+}
+
+.grupo_filtros { /* Cada grupo de filtros (precio / estrellas) */
+    margin-bottom: 20px; /* Separación entre grupos */
+}
+
+.grupo_filtros h3 { /* Título de cada grupo de filtros */
+    font-size: 16px; /* Tamaño de letra */
+    color: #00E8F8; /* Color azul */
+    margin: 0 0 10px 0; /* Solo margen abajo */
+}
+
+.filtros_lista { /* Lista de enlaces de filtros */
+    list-style: none; /* Quita los puntos */
+    margin: 0; /* Sin margen */
+    padding: 0; /* Sin relleno */
+}
+
+.filtros_lista li { /* Cada opción del filtro */
+    margin-bottom: 8px; /* Separación abajo */
+}
+
+.lista_hoteles { /* Columna derecha con los hoteles */
+    width: 73%; /* Columna ancha */
+}
+
+.tarjeta_hotel { /* Cada hotel */
+    background-color: #161622; /* Fondo oscuro */
+    border: 2px solid #00E8F8; /* Borde azul */
+    border-radius: 10px; /* Esquinas redondeadas */
+    padding: 20px; /* Relleno interior */
+    margin-bottom: 25px; /* Separación con el siguiente hotel */
+}
+
+.tarjeta_hotel .titulo-secundario { /* Nombre del hotel */
+    margin-top: 0; /* Sin margen arriba */
+    margin-bottom: 15px; /* Margen abajo */
+}
+
+.tarjeta_hotel_img { /* Caja de la imagen del hotel */
+    width: 100%; /* Todo el ancho */
+    height: 240px; /* Alto fijo */
+    overflow: hidden; /* Oculta lo que sobre */
+    border-radius: 8px; /* Esquinas redondeadas */
+    margin-bottom: 15px; /* Separación con el texto */
+}
+
+.tarjeta_hotel_img img { /* Foto del hotel */
+    width: 100%; /* Todo el ancho */
+    height: 100%; /* Todo el alto */
+    object-fit: cover; /* No deforma la imagen */
+    display: block; /* Quita espacio inferior */
+}
+
+.tarjeta_hotel p { /* Descripción del hotel */
+    margin: 0 0 15px 0; /* Solo margen abajo */
+    line-height: 1.5; /* Espacio entre líneas */
+}
+
+@media (max-width: 768px) { /* Ajustes de hoteles para móvil */
+    .carrusel_hoteles .carousel-item { /* Carrusel más bajo en móvil */
+        height: 260px; /* Reduce la altura */
+    }
+
+    .cabecera_hoteles { /* Cabecera más ancha */
+        width: 90%; /* Aprovecha mejor la pantalla */
+    }
+
+    .contenedor_hoteles { /* Pasa de 2 columnas a 1 */
+        width: 90%; /* Más ancho */
+        flex-direction: column; /* Filtros arriba y hoteles abajo */
+    }
+
+    .sidebar_hoteles { /* La barra lateral deja de estar fija en móvil */
+        width: 100%; /* Todo el ancho */
+        position: static; /* Se coloca arriba normal */
+        margin-bottom: 25px; /* Separación con los hoteles */
+    }
+
+    .filtros_lista { /* Filtros en horizontal */
+        display: flex; /* Opciones en la misma fila */
+        flex-wrap: wrap; /* Bajan si no caben */
+    }
+
+    .filtros_lista li { /* Espacio entre filtros en móvil */
+        margin-right: 15px; /* Separación a la derecha */
+    }
+
+    .lista_hoteles { /* Lista a ancho completo */
+        width: 100%; /* Todo el ancho */
+    }
+
+    .tarjeta_hotel_img { /* Imagen más baja en móvil */
+        height: 190px; /* Reduce altura */
+    }
+}
+
+/* Eric Salinas Bara */
+
+.contenedor_transporte { /* Contenedor principal de mapa y transporte */
+    width: 80%; /* Ocupa el 80% de la pantalla */
+    margin: 0 auto; /* Centrado */
+    padding: 35px 0; /* Espacio arriba y abajo */
+}
+
+.cabecera_transporte { /* Título e introducción de transporte */
+    margin-bottom: 30px; /* Separación abajo */
+}
+
+.cabecera_transporte .titulo-principal { /* Título de la página */
+    margin: 0 0 10px 0; /* Solo margen abajo */
+}
+
+.cabecera_transporte p { /* Párrafo de introducción */
+    margin: 0; /* Sin margen */
+    line-height: 1.5; /* Espacio entre líneas */
+}
+
+.mapa_split { /* Diseño 50/50 (mapa izquierda, tabla derecha) */
+    display: flex; /* En la misma fila */
+    justify-content: space-between; /* Separados */
+    align-items: flex-start; /* Alineados arriba */
+    margin-bottom: 40px; /* Separación abajo */
+}
+
+.mapa_columna { /* Columna izquierda del mapa */
+    width: 48%; /* Casi la mitad */
+}
+
+.mapa_columna iframe { /* Tamaño del mapa de Google */
+    width: 100%; /* Todo el ancho de su columna */
+    height: 400px; /* Alto fijo */
+    display: block; /* Quita espacio inferior */
+}
+
+.tabla_horarios_contenedor { /* Columna derecha de la tabla */
+    width: 48%; /* Casi la mitad */
+    overflow: auto; /* Permite hacer scroll si no cabe en móvil */
+}
+
+.tabla_horarios { /* Tabla de horarios y teléfonos */
+    width: 100%; /* Todo el ancho */
+    border-collapse: collapse; /* Junta los bordes de las celdas */
+    background-color: #161622; /* Fondo oscuro */
+    border: 2px solid #00E8F8; /* Borde azul */
+}
+
+.tabla_horarios th,
+.tabla_horarios td { /* Celdas de la tabla */
+    padding: 12px 10px; /* Relleno interior */
+    text-align: left; /* Texto a la izquierda */
+    border: 1px solid #2d2c3c; /* Borde fino entre celdas */
+    font-size: 14px; /* Tamaño de letra */
+}
+
+.tabla_horarios th { /* Encabezados de la tabla */
+    background-color: #00E8F8; /* Fondo azul */
+    color: #000000; /* Letra negra */
+    font-family: 'Orbitron', sans-serif; /* Letra de títulos */
+    font-size: 13px; /* Tamaño de letra */
+}
+
+.tarjeta_transporte { /* Cada tarjeta de cómo llegar */
+    display: flex; /* Texto y foto uno al lado del otro */
+    justify-content: space-between; /* Separados */
+    align-items: center; /* Centrados en vertical */
+    background-color: #161622; /* Fondo oscuro */
+    border: 2px solid #00E8F8; /* Borde azul */
+    border-radius: 10px; /* Esquinas redondeadas */
+    padding: 20px; /* Relleno interior */
+    margin-bottom: 25px; /* Separación entre tarjetas */
+}
+
+.info_transporte { /* Texto de la tarjeta de transporte */
+    width: 58%; /* Más de la mitad */
+    padding-right: 20px; /* Separación con la foto */
+}
+
+.info_transporte .titulo-terciario { /* Título del medio de transporte */
+    margin-top: 0; /* Sin margen arriba */
+}
+
+.info_transporte ul { /* Lista de puntos */
+    margin: 0; /* Sin margen */
+    padding-left: 20px; /* Sangría para los puntos */
+    line-height: 1.5; /* Espacio entre líneas */
+}
+
+.tarjeta_transporte_img { /* Caja de la imagen de transporte */
+    width: 40%; /* Ancho de la foto */
+    height: 220px; /* Alto fijo */
+    overflow: hidden; /* Oculta lo que sobre */
+    border-radius: 8px; /* Esquinas redondeadas */
+}
+
+.tarjeta_transporte_img img { /* Foto de transporte */
+    width: 100%; /* Todo el ancho */
+    height: 100%; /* Todo el alto */
+    object-fit: cover; /* No deforma la foto */
+    display: block; /* Quita espacio inferior */
+}
+
+.boton_como_llegar { /* Botón flotante para móvil */
+    display: none; /* Oculto en ordenador */
+}
+
+@media (max-width: 768px) { /* Ajustes de mapa y transporte para móvil */
+    .contenedor_transporte { /* Contenedor más ancho en móvil */
+        width: 90%; /* Aprovecha mejor la pantalla */
+        padding-bottom: 80px; /* Deja hueco abajo para el botón fijo */
+    }
+
+    .mapa_split { /* Mapa arriba y tabla abajo */
+        flex-direction: column; /* En vertical */
+    }
+
+    .mapa_columna { /* Mapa a ancho completo */
+        width: 100%; /* Todo el ancho */
+        margin-bottom: 25px; /* Separación con la tabla */
+    }
+
+    .mapa_columna iframe { /* Altura útil del mapa en móvil */
+        height: 320px; /* Para que no se quede pequeño */
+    }
+
+    .tabla_horarios_contenedor { /* Tabla a ancho completo */
+        width: 100%; /* Todo el ancho */
+    }
+
+    .tabla_horarios { /* Ancho mínimo para activar el scroll horizontal */
+        min-width: 500px; /* Evita que se aplasten las columnas */
+    }
+
+    .tarjeta_transporte { /* Tarjetas de transporte en vertical */
+        flex-direction: column; /* Texto arriba y foto abajo */
+    }
+
+    .info_transporte { /* Texto a ancho completo */
+        width: 100%; /* Todo el ancho */
+        padding-right: 0; /* Quita el relleno lateral */
+        margin-bottom: 15px; /* Separación con la foto */
+    }
+
+    .tarjeta_transporte_img { /* Foto a ancho completo */
+        width: 100%; /* Todo el ancho */
+        height: 200px; /* Algo más baja */
+    }
+
+    .boton_como_llegar { /* Muestra el botón fijo abajo a la derecha */
+        display: inline-block; /* Se vuelve visible */
+        position: fixed; /* Siempre visible al hacer scroll */
+        bottom: 20px; /* Pegado abajo */
+        right: 20px; /* Pegado a la derecha */
+        z-index: 200; /* Por encima del resto de cosas */
+    }
 }

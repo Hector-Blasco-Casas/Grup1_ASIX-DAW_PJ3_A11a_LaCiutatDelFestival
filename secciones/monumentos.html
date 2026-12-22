@@ -1,108 +1,110 @@
 <!DOCTYPE html>
+<!-- Wiliam Huamani López -->
 <html lang="es">
 <head>
-   <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurantes - Cronos City Guide</title>
-    <link rel="stylesheet" href="../estilos.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="../img/isotipo.png" type="image/png">
 
+    <!-- Conectamos las fuentes que se van a usar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
-      
+    <!-- Enlazamos con la hoja de estilos -->
+    <link rel="stylesheet" href="../estilos.css" type="text/css">
 
-</style>
-
-
+    <!-- Le ponemos título a la página (lo que aparece en la pestaña del navegador) -->
+    <title>Monumentos - Cronos City Guide</title>
 </head>
-
-<!-- wiliam -->
-
 <body>
-  <header class="header-principal">
-        <nav class="nav-principal">
-            <a href="../index.html" class="logo">Cronos City Guide</a>
-            <ul class="nav-links">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="monumentos.html">Monumentos</a></li>
-                <li><a href="restaurantes.html" class="activo">Restaurantes</a></li>
-                <li><a href="hoteles.html">Hoteles</a></li>
-                <li><a href="mapa_transporte.html">Mapa y Transporte</a></li>
+    <!-- Encabezado -->
+    <header class="encabezado">
+        <a href="../index.html" class="logo">
+            <img src="../img/isotipo.png" alt="Isotipo Cronos Festival">
+            <span>CHRONOS ALPHA GUÍA CIUDAD</span>
+        </a>
+        <nav class="navegacion">
+            <ul class="navegacion_links">
+                <li><a href="../index.html" class="enlace">Inicio</a></li>
+                <li><a href="./monumentos.html" class="enlace-activo">Monumentos</a></li>
+                <li><a href="./restaurantes.html" class="enlace">Restaurantes</a></li>
+                <li><a href="./hoteles.html" class="enlace">Hoteles</a></li>
+                <li><a href="./mapa_transporte.html" class="enlace">Mapa y Transporte</a></li>
             </ul>
         </nav>
     </header>
 
-  <main class="patrimonio_uno">
-    <section class="patrimonio_dos">
-      <h1>Guía de Patrimonio</h1>
-      <p>Cinco lugares emblemáticos de Barcelona y su entorno para descubrir durante el día entre conciertos</p>
-    </section>
+    <!-- Contenido principal (los 5 monumentos en zig-zag) -->
+    <main class="contenedor_monumentos">
+        <!-- Título y descripción de la página -->
+        <section class="cabecera_monumentos">
+            <h1 class="titulo-principal">Guía de Patrimonio</h1>
+            <p>Cinco lugares emblemáticos de Barcelona y su entorno para descubrir durante el día entre conciertos.</p>
+        </section>
 
-    <!-- Sección 1 -->
-    <article class="zigzag-item">
-      <div class="zigzag-media">
-        <img src="" alt="Sagrada Familia">
-       </div>
-       <div class="zigzag-content">
-        <h2>01. Sagrada Familia</h2>
-        <a href="https://sagradafamilia.org/es/home">WEB SAGRADA FAMILIA</a> 
-        <p>Barcelona es una ciudad que debes visitar alguna vez en la vida, por su imponente belleza arquitectónica marcada por el modernismo y Antoni Gaudí,
-            por sus increíbles pulmones verdes y parques, su gran agenda de ocio, la playa, y una exquisita oferta de la mejor cocina local y gastronomía española.</p>
-      </div>
-    </article>
+        <!-- Primer monumento (imagen izquierda, texto derecha) -->
+        <article class="tarjeta_monumento">
+            <div class="tarjeta_monumento_img">
+                <img src="../img/monumentos/SagradaFamilia.png" alt="01. Sagrada Familia">
+            </div>
+            <div class="info_monumento">
+                <h2 class="titulo-secundario">01. Sagrada Familia</h2>
+                <a href="https://sagradafamilia.org/es/home" class="enlace" target="_blank">WEB SAGRADA FAMILIA</a>
+                <p>Barcelona es una ciudad que debes visitar alguna vez en la vida, por su imponente belleza arquitectónica marcada por el modernismo y Antoni Gaudí, por sus increíbles pulmones verdes y parques, su gran agenda de ocio, la playa, y una exquisita oferta de la mejor cocina local y gastronomía española.</p>
+            </div>
+        </article>
 
-    <!-- Sección 2 -->
-    <article class="zigzag-item is-reverse">
-      <div class="zigzag-media">
-        <img src="" alt="02. Parque Güell">
-       </div>
-      <div class="zigzag-content">
-        <h2>02. Parque Güell</h2>
-          <a href="https://parkguell.barcelona/es">WEB PARQUE GUELL</a>
-        <p>La mejor forma de terminar la jornada es adentrarse en el parque para disfrutar de un tranquilo paseo, lejos del bullicio de la ciudad,
-           y descubrir multitud de esculturas de animales y columnas en forma de árbol, así como el Monumento del Calvario que os regalará las mejores vistas.</p>
-      </div>
-    </article>
-    
-    <!-- Sección 3 -->
-    <article class="zigzag-item">
-      <div class="zigzag-media">
-        <img src="" alt="03. Sagrada Familia">
-      </div>
-      <div class="zigzag-content">
-       <h2>03 Catedral Basílica Metropolitana </h2>
-       <a href=" https://catedralbcn.org/es/">WEB CATEDRAL BASILICA METROPOLITANA</a>
-        <p>La Catedral de la Santa Cruz y Santa Eulalia de Barcelona se encuentra en el Barrio Gótico, en nuestra opinión, uno de los más especiales de la ciudad,
-           por lo que la visita más que recomendada a la misma será una excusa perfecta para conocerlo. El templo tiene un gran carácter y personalidad, destacando entre otras muchas catedrales que hayas visto con anterioridad</p>
-      </div>
-    </article>
+        <!-- Segundo monumento (texto izquierda, imagen derecha) -->
+        <article class="tarjeta_monumento monumento_inverso">
+            </div>
+            <div class="info_monumento">
+                <h2 class="titulo-secundario">02. Parque Güell</h2>
+                <a href="https://parkguell.barcelona/es" class="enlace" target="_blank">WEB PARQUE GÜELL</a>
+                <p>La mejor forma de terminar la jornada es adentrarse en el parque para disfrutar de un tranquilo paseo, lejos del bullicio de la ciudad, y descubrir multitud de esculturas de animales y columnas en forma de árbol, así como el Monumento del Calvario que os regalará las mejores vistas.</p>
+            </div>
+        </article>
 
-    <!-- Sección 4 -->
-    <article class="zigzag-item is-reverse">
-      <div class="zigzag-media">
-        <img src="" alt="06. Parque Güell">
-       </div>
-       <div class="zigzag-content">
-        <h2>04b.Mercado de San José o La Boquería </h2>
-         <a href="https://patrimoni.gencat.cat/es/coleccion/mercado-de-la-boqueria">WEB MERCADO DE SAN JOSE </a>
-        <p> Es el mercado por excelencia de Barcelona, donde se encuentran los turistas y los locales ,  
-          Ocupa una superficie de 2.500 metros cuadrados y conserva esa cubierta de hierro desde 1914. Entre el animado ambiente de los puestos que ofrecen todo tipo de alimentos, incluso menús ya preparados para degustar los productos típicos de la zona </p>
-      </div>
-    </article>
+        <!-- Tercer monumento (imagen izquierda, texto derecha) -->
+        <article class="tarjeta_monumento">
+            <div class="tarjeta_monumento_img">
+                <img src="../img/monumentos/CatedralBasilicaMetropolitana.png" alt="03. Catedral Basílica Metropolitana">
+            </div>
+            <div class="info_monumento">
+                <h2 class="titulo-secundario">03. Catedral Basílica Metropolitana</h2>
+                <a href="https://catedralbcn.org/es/" class="enlace" target="_blank">WEB CATEDRAL BASÍLICA METROPOLITANA</a>
+                <p>La Catedral de la Santa Cruz y Santa Eulalia de Barcelona se encuentra en el Barrio Gótico, uno de los más especiales de la ciudad, por lo que su visita es una excusa perfecta para conocerlo. El templo tiene un gran carácter y personalidad, destacando entre otras muchas catedrales que hayas visto con anterioridad.</p>
+            </div>
+        </article>
 
+        <!-- Cuarto monumento (texto izquierda, imagen derecha) -->
+        <article class="tarjeta_monumento monumento_inverso">
+            <div class="tarjeta_monumento_img">
+                <img src="../img/monumentos/MercatLaBoqueria.png" alt="04. Mercado de San José o La Boquería">
+            </div>
+            <div class="info_monumento">
+                <h2 class="titulo-secundario">04. Mercado de San José o La Boquería</h2>
+                <a href="https://patrimoni.gencat.cat/es/coleccion/mercado-de-la-boqueria" class="enlace" target="_blank">WEB MERCADO DE SAN JOSÉ</a>
+                <p>Es el mercado por excelencia de Barcelona, donde se encuentran los turistas y los locales. Ocupa una superficie de 2.500 metros cuadrados y conserva su cubierta de hierro desde 1914. Entre el animado ambiente de los puestos se ofrecen todo tipo de alimentos, incluso menús preparados para degustar productos típicos de la zona.</p>
+            </div>
+        </article>
 
-    <!-- Sección 5-->
-    <article class="zigzag-item">
-      <div class="zigzag-media">
-        <img src="" alt="05. Sagrada Familia">
-      </div>
-       <div class="zigzag-content">
-        <h2>05. Casa Batlló</h2>
-        <a href="https://www.casabatllo.es/en/">WEB CASA BATLLO</a>
-        <p>La importancia de esta calle viene dada por los edificios modernistas que en ella se encuentran, como la Casa Amatler,
-           Lleó Morero o Fuster, pero sin duda por las dos realizadas por Antonio Gaudí</p>
-      </div>
-    </article>
+        <!-- Quinto monumento (imagen izquierda, texto derecha) -->
+        <article class="tarjeta_monumento">
+            <div class="tarjeta_monumento_img">
+                <img src="../img/monumentos/CasaBatllo.png" alt="05. Casa Batlló">
+            </div>
+            <div class="info_monumento">
+                <h2 class="titulo-secundario">05. Casa Batlló</h2>
+                <a href="https://www.casabatllo.es/en/" class="enlace" target="_blank">WEB CASA BATLLÓ</a>
+                <p>La importancia del Passeig de Gràcia viene dada por los edificios modernistas que en ella se encuentran, como la Casa Amatller, Lleó Morera o Fuster, pero sin duda destacan especialmente las dos obras realizadas por Antoni Gaudí.</p>
+            </div>
+        </article>
+    </main>
 
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <p>CHRONOS ALPHA FESTIVAL &copy; 2026 - CHRONOS ALPHA FESTIVAL</p> <!-- &copy; es el símbolo de copyright -->
+    </footer>
 </body>
 </html>

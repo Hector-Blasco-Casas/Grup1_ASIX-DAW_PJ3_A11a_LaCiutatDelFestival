@@ -1,45 +1,183 @@
 <!DOCTYPE html>
+<!-- Eric Salinas Bara -->
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="../img/isotipo.png" type="image/png">
-    <link rel="stylesheet" href="../estilos.css">
-    <title>Mapa y transporte</title>
 
+    <!-- Conectamos las fuentes que se van a usar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+    <!-- Enlazamos con la hoja de estilos -->
+    <link rel="stylesheet" href="../estilos.css" type="text/css">
+
+    <!-- Le ponemos título a la página (lo que aparece en la pestaña del navegador) -->
+    <title>Mapa y Transporte - Cronos City Guide</title>
 </head>
 <body>
-<h1 class="titulo-principal">Mapa y transporte</h1>
+    <!-- Encabezado -->
+    <header class="encabezado">
+        <a href="../index.html" class="logo">
+            <img src="../img/isotipo.png" alt="Isotipo Cronos Festival">
+            <span>CHRONOS ALPHA GUÍA CIUDAD</span>
+        </a>
+        <nav class="navegacion">
+            <ul class="navegacion_links">
+                <li><a href="../index.html" class="enlace">Inicio</a></li>
+                <li><a href="./monumentos.html" class="enlace">Monumentos</a></li>
+                <li><a href="./restaurantes.html" class="enlace">Restaurantes</a></li>
+                <li><a href="./hoteles.html" class="enlace">Hoteles</a></li>
+                <li><a href="./mapa_transporte.html" class="enlace-activo">Mapa y Transporte</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<h2 class="titulo-secundario">Ubicación</h2>
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2707.8565837682586!2d2.222082775535266!3d41.411463394502405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a3570b2f21c5%3A0xe64ccf62dc44a7ed!2sParc%20del%20F%C3%B2rum!5e1!3m2!1sca!2ses!4v1797337008614!5m2!1sca!2ses" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <!-- Contenido principal -->
+    <main class="contenedor_transporte">
+        <!-- Título y texto introductorio -->
+        <section class="cabecera_transporte">
+            <h1 class="titulo-principal">Mapa y Transporte</h1>
+            <p>El festival se celebra en el Parc del Fòrum (junto a la Plaça del Fòrum, entre el distrito de Sant Martí en Barcelona y Sant Adrià de Besòs). Al tratarse de un espacio abierto junto al litoral, la opción más cómoda y recomendada para los asistentes es el transporte público.</p>
+        </section>
 
-<h2 class="titulo-secundario">Cómo acceder al recinto</h2>
-<p>El festival se celebra en el Parc del Fòrum (junto a la Plaça del Fòrum, entre el distrito de Sant Martí en Barcelona y Sant Adrià de Besòs). Al tratarse de un espacio abierto junto al litoral, la opción más cómoda y recomendada para los asistentes es el transporte público.</p>
+        <!-- Pantalla partida 50/50 (mapa a la izquierda, tabla a la derecha) -->
+        <section class="mapa_split">
+            <!-- Columna del mapa de Google -->
+            <div class="mapa_columna">
+                <h2 class="titulo-secundario">Ubicación</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2707.8565837682586!2d2.222082775535266!3d41.411463394502405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a3570b2f21c5%3A0xe64ccf62dc44a7ed!2sParc%20del%20F%C3%B2rum!5e1!3m2!1sca!2ses!4v1797337008614!5m2!1sca!2ses" title="Mapa del Parc del Fòrum" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
 
-<h3 class="titulo-terciario">Metro</h3>
-<ul>
-    <li><b>Estación más cercana:</b> <a class="enlace" href="https://www.tmb.cat/es/barcelona/metro/-/lineametro/estacion/416" target="_blank">El Maresme | Fòrum</a> (Línea L4 - amarilla), situada a pocos minutos a pie de los accesos principales del recinto.</li>
-    <li>Ideal para desplazamientos directos desde el centro de Barcelona y zonas conectadas con el resto de la red de metro.</li>
-</ul>
+            <!-- Columna de la tabla de horarios y teléfonos -->
+            <div class="tabla_horarios_contenedor">
+                <h2 class="titulo-secundario">Horarios y teléfonos de interés</h2>
+                <table class="tabla_horarios">
+                    <thead>
+                        <tr>
+                            <th>Servicio / Línea</th>
+                            <th>Horario</th>
+                            <th>Frecuencia</th>
+                            <th>Teléfono</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Bus H16 / V31 / 7</td>
+                            <td>05:00 - 23:00</td>
+                            <td>Cada 8 - 12 min</td>
+                            <td>932 987 000</td>
+                        </tr>
+                        <tr>
+                            <td>Bus Nocturno N6 / N7</td>
+                            <td>22:40 - 05:20</td>
+                            <td>Cada 20 min</td>
+                            <td>932 987 000</td>
+                        </tr>
+                        <tr>
+                            <td>Metro L4 (El Maresme | Fòrum)</td>
+                            <td>05:00 - 00:00 (Vie/Sáb 24h)</td>
+                            <td>Cada 4 - 6 min</td>
+                            <td>932 987 000</td>
+                        </tr>
+                        <tr>
+                            <td>Tranvía T4 (Fòrum)</td>
+                            <td>05:00 - 00:00 (Vie/Sáb 02:00)</td>
+                            <td>Cada 8 min</td>
+                            <td>900 701 181</td>
+                        </tr>
+                        <tr>
+                            <td>Rodalies R1 (Sant Adrià)</td>
+                            <td>05:15 - 23:45</td>
+                            <td>Cada 10 - 15 min</td>
+                            <td>900 410 041</td>
+                        </tr>
+                        <tr>
+                            <td>Taxi Barcelona (AMB)</td>
+                            <td>24 horas</td>
+                            <td>Servicio continuo</td>
+                            <td>933 033 033</td>
+                        </tr>
+                        <tr>
+                            <td>Emergencias</td>
+                            <td>24 horas</td>
+                            <td>Inmediato</td>
+                            <td>112</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-<h3 class="titulo-terciario">Tranvía (Trambesòs)</h3>
-<ul>
-    <li><b>Parada:</b> <a class="enlace" href="https://transportam.cat/es/stops/tram-frum" target="_blank">Fórum (Línea T4)</a>, ubicada en las inmediaciones de la plaza y los accesos del parque.</li>
-    <li>Una alternativa práctica y cómoda por superficie desde distintos puntos del eje litoral y el área metropolitana.</li>
-</ul>
+        <!-- Tarjetas con las formas de llegar al festival -->
+        <section class="lista_transporte">
+            <h2 class="titulo-secundario">Cómo acceder al recinto</h2>
 
-<h3 class="titulo-terciario">Cercanías / Rodalies y desplazamientos desde fuera</h3>
-<ul>
-    <li>La estación de <a class="enlace" href="https://www.adif.es/w/79403-st.-adri%C3%A0-de-bes%C3%B2s" target="_blank">Sant Adrià de Besòs</a> ofrece conexión ferroviaria en la zona cercana al recinto, útil si los asistentes llegan desde otras localidades o combinan tren con tranvía, autobús o a pie.</li>
-</ul>
+            <!-- Opción 1 (Metro) -->
+            <article class="tarjeta_transporte">
+                <div class="info_transporte">
+                    <h3 class="titulo-terciario">Metro</h3>
+                    <ul>
+                        <li><strong>Estación más cercana:</strong> <a class="enlace" href="https://www.tmb.cat/es/barcelona/metro/-/lineametro/estacion/416" target="_blank">El Maresme | Fòrum</a> (Línea L4 - amarilla), situada a pocos minutos a pie de los accesos principales del recinto.</li>
+                        <li>Ideal para desplazamientos directos desde el centro de Barcelona y zonas conectadas con el resto de la red de metro.</li>
+                    </ul>
+                </div>
+                <div class="tarjeta_transporte_img">
+                    <img src="../img/inicio/Transporte.png" alt="Acceso en metro al Parc del Fòrum">
+                </div>
+            </article>
 
-<h3 class="titulo-terciario">A pie, bicicleta o vehículo privado</h3>
-<ul>
-    <li><b>A pie y en bicicleta:</b> El entorno cuenta con paseos amplios y zonas marítimas abiertas; conviene indicar en la web qué puerta o acceso peatonal estará habilitado según el aforo del festival.</li>
-    <li><b>Coche y taxi/VTC:</b> En eventos multitudinarios en el Fòrum suele haber restricciones de tráfico o alta demanda en las vías próximas. Es recomendable aconsejar el uso de transporte público y, si se habilita alguna zona de descenso o aparcamiento cercana, detallarlo con precisión.</li>
-</ul>
+            <!-- Opción 2 (Tranvía) -->
+            <article class="tarjeta_transporte">
+                <div class="info_transporte">
+                    <h3 class="titulo-terciario">Tranvía (Trambesòs)</h3>
+                    <ul>
+                        <li><strong>Parada:</strong> <a class="enlace" href="https://transportam.cat/es/stops/tram-frum" target="_blank">Fórum (Línea T4)</a>, ubicada en las inmediaciones de la plaza y los accesos del parque.</li>
+                        <li>Una alternativa práctica y cómoda por superficie desde distintos puntos del eje litoral y el área metropolitana.</li>
+                    </ul>
+                </div>
+                <div class="tarjeta_transporte_img">
+                    <img src="../img/transporte/ParadaTranvia.png" alt="Parada de tranvía Fòrum T4">
+                </div>
+            </article>
 
+            <!-- Opción 3 (Rodalies / Cercanías) -->
+            <article class="tarjeta_transporte">
+                <div class="info_transporte">
+                    <h3 class="titulo-terciario">Cercanías / Rodalies y desplazamientos desde fuera</h3>
+                    <ul>
+                        <li>La estación de <a class="enlace" href="https://www.adif.es/w/79403-st.-adri%C3%A0-de-bes%C3%B2s" target="_blank">Sant Adrià de Besòs</a> ofrece conexión ferroviaria en la zona cercana al recinto, útil si los asistentes llegan desde otras localidades o combinan tren con tranvía, autobús o a pie.</li>
+                    </ul>
+                </div>
+                <div class="tarjeta_transporte_img">
+                    <img src="../img/transporte/EstacioSantAdria.png" alt="Estación de Rodalies Sant Adrià de Besòs">
+                </div>
+            </article>
+
+            <!-- Opción 4 (A pie, bici o coche) -->
+            <article class="tarjeta_transporte">
+                <div class="info_transporte">
+                    <h3 class="titulo-terciario">A pie, bicicleta o vehículo privado</h3>
+                    <ul>
+                        <li><strong>A pie y en bicicleta:</strong> El entorno cuenta con paseos amplios y zonas marítimas abiertas; conviene seguir la señalización de acceso peatonal según el aforo del festival.</li>
+                        <li><strong>Coche y taxi/VTC:</strong> En eventos multitudinarios en el Fòrum suele haber restricciones de tráfico o alta demanda en las vías próximas. Es recomendable aconsejar el uso de transporte público.</li>
+                    </ul>
+                </div>
+                <div class="tarjeta_transporte_img">
+                    <img src="../img/transporte/PaseosForum.png" alt="Paseos y accesos del Parc del Fòrum">
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Botón fijo que solo sale en móvil -->
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Parc+del+Forum+Barcelona" target="_blank" class="boton boton_como_llegar">Cómo llegar</a>
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <p>CHRONOS ALPHA FESTIVAL &copy; 2026 - CHRONOS ALPHA FESTIVAL</p> <!-- &copy; es el símbolo de copyright -->
+    </footer>
 </body>
 </html>

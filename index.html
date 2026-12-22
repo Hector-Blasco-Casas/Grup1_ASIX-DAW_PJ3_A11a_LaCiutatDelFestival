@@ -1,13 +1,24 @@
 <!DOCTYPE html>
+<!-- Héctor Blasco Casas -->
 <html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="img/isotipo.png" type="image/png">
+
+    <!-- Conectamos las fuentes que se van a usar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Enlazamos con la hoja de estilos -->
     <link rel="stylesheet" href="estilos.css" type="text/css">
-    <title>BARCELONA - La Ciudad del Festival</title>
+
+    <!-- Le ponemos título a la página (lo que aparece en la pestaña del navegador) -->
+    <title>Inicio - Cronos City Guide</title>
 </head>
 <body>
+    <!-- Encabezado -->
     <header class="encabezado">
         <a href="./index.html" class="logo">
             <img src="./img/isotipo.png" alt="Isotipo Cronos Festival">
@@ -24,6 +35,7 @@
         </nav>
     </header>
 
+    <!-- Portada (imagen de fondo + texto) -->
     <section class="portada">
         <div class="texto">
             <h1 class="titulo-principal">¡Bienvenido a Barcelona!</h1>
@@ -31,10 +43,7 @@
         </div>
     </section>
 
-    <section class="video">
-        <iframe width="70%" height="500" src="https://www.youtube.com/embed/FGRvP8eoPdw?si=eHto7TQdejPw86AV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </section>
-
+    <!-- Texto bienvenida a la ciudad -->
     <main class="contenedor_inicio">
         <section class="intro_barcelona">
             <h2 class="titulo-secundario">La ciudad que acoge el festival</h2>
@@ -42,46 +51,57 @@
             <p>El máximo exponente de esta transformación contemporánea es el Parc del Fòrum, inaugurado en 2004 con motivo del Fòrum Universal de les Cultures. Este proyecto reconvirtió una antigua zona industrial junto al mar en un espacio abierto de arquitectura futurista —presidido por su emblemática pérgola fotovoltaica y el edificio triangular de Herzog &amp; de Meuron—, consolidándose hoy como el gran epicentro de la innovación y los mayores festivales de música internacionales de Barcelona.</p>
         </section>
 
+        <!-- Vídeo de YouTube incrustado -->
+        <section class="video">
+            <h2 class="titulo-secundario">Descubre el ambiente de Barcelona</h2>
+            <iframe src="https://www.youtube.com/embed/FGRvP8eoPdw?si=eHto7TQdejPw86AV" title="Vídeo promocional de Barcelona" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+        <!-- Tabla con las 4 secciones del sitio web -->
         <section class="tabla_secciones">
-            <article class="card-seccion">
+            <!-- Primera sección (monumentos) -->
+            <article class="tarjeta_seccion">
                 <div>
-                    <a href="secciones/monumentos.html" class="card-seccion-img" alt="Ir a Monumentos">
-                        <img src="./img/inicio/SagradaFamilia.webp" alt="La Sagrada y la Familia" class="imagen">
+                    <a href="./secciones/monumentos.html" class="tarjeta_seccion_img" title="Ir a Monumentos">
+                        <img src="./img/inicio/SagradaFamilia.webp" alt="Basílica de la Sagrada Família">
                     </a>
                     <h3 class="titulo-terciario">Monumentos</h3>
                     <p>Descubre los 5 lugares más emblemáticos de Barcelona para visitar durante el día.</p>
                 </div>
                 <a href="./secciones/monumentos.html" class="boton">Explorar Monumentos</a>
             </article>
-            <br>
+
+            <!-- Segunda sección (restaurantes) -->
             <article class="tarjeta_seccion">
                 <div>
-                    <a href="./secciones/restaurantes.html" class="card-seccion-img" title="Ir a Restaurantes">
-                        <img src="./img/inicio/Gastronomia.png" alt="Gastronomía y tapas en Barcelona" class="imagen">
+                    <a href="./secciones/restaurantes.html" class="tarjeta_seccion_img" title="Ir a Restaurantes">
+                        <img src="./img/inicio/Gastronomia.png" alt="Gastronomía y tapas en Barcelona">
                     </a>
-                    <h3>Restaurantes</h3>
+                    <h3 class="titulo-terciario">Restaurantes</h3>
                     <p>Los 9 restaurantes, bares de tapas y copas más representativos de la ciudad.</p>
                 </div>
-                <a href="secciones/restaurantes.html" class="boton">Ver Restaurantes</a>
+                <a href="./secciones/restaurantes.html" class="boton">Ver Restaurantes</a>
             </article>
-            <br>
+
+            <!-- Tercera sección (hoteles) -->
             <article class="tarjeta_seccion">
                 <div>
-                    <a href="./secciones/hoteles.html" class="card-seccion-img" title="Ir a Hoteles">
-                        <img src="./img/inicio/Hoteles.png" alt="Alojamiento cerca del festival" class="imagen">
+                    <a href="./secciones/hoteles.html" class="tarjeta_seccion_img" title="Ir a Hoteles">
+                        <img src="./img/inicio/Hoteles.png" alt="Alojamiento cerca del festival">
                     </a>
                     <h3 class="titulo-terciario">Hoteles</h3>
                     <p>Alojamientos recomendados cerca del Parc del Fòrum para descansar tras los conciertos.</p>
                 </div>
                 <a href="./secciones/hoteles.html" class="boton">Buscar Alojamiento</a>
             </article>
-            <br>
+
+            <!-- Cuarta sección (mapa y transporte) -->
             <article class="tarjeta_seccion">
                 <div>
-                    <a href="./secciones/mapa_transporte.html" class="card-seccion-img" title="Ir a Mapa y Transporte">
-                        <img src="./img/inicio/Transporte.png" alt="Transporte público hacia el Parc del Fòrum" class="imagen">
+                    <a href="./secciones/mapa_transporte.html" class="tarjeta_seccion_img" title="Ir a Mapa y Transporte">
+                        <img src="./img/inicio/Transporte.png" alt="Transporte público hacia el Parc del Fòrum">
                     </a>
-                    <h3>Mapa y Transporte</h3>
+                    <h3 class="titulo-terciario">Mapa y Transporte</h3>
                     <p>Indicaciones, mapa interactivo y horarios de metro, tram y bus para llegar al recinto.</p>
                 </div>
                 <a href="./secciones/mapa_transporte.html" class="boton">Cómo Llegar</a>
@@ -89,8 +109,9 @@
         </section>
     </main>
 
-    <footer class="pie_pagina">
-        <p>CHRONOS ALPHA FESTIVAL &copy; 2026 - Guía Turística de Barcelona</p>
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <p>CHRONOS ALPHA FESTIVAL &copy; 2026 - CHRONOS ALPHA FESTIVAL</p> <!-- %copy es el símbolo de copyright -->
     </footer>
 </body>
 </html>

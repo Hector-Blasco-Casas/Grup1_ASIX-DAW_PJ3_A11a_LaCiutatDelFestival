@@ -1,115 +1,202 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- Mari Dandjinou Antia -->
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="../img/isotipo.png" type="image/png">
-    <link rel="stylesheet" href="../estilos.css">
-    <title>Hoteles</title>
+
+    <!-- Conectamos las fuentes que se van a usar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Enlazamos Bootstrap para el carrusel de arriba -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Enlazamos con la hoja de estilos (después de Bootstrap para que manden los nuestros) -->
+    <link rel="stylesheet" href="../estilos.css" type="text/css">
+
+    <!-- Le ponemos título a la página (lo que aparece en la pestaña del navegador) -->
+    <title>Hoteles - Cronos City Guide</title>
 </head>
 <body>
-    <h1 class="titulo-principal">Hoteles</h1>
-    <!-- Filtros de hoteles -->
-    <div class="sidebarHoteles">
-    </div>
-    
-    <!-- Poner hoteles en tarjetas (9) -->
-    <div id="hoteles">
-        <section>
-            <h3 class="titulo-secundario">Barcelona Princess</h3></a>
-            <div class="fotos">
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
+    <!-- Encabezado -->
+    <header class="encabezado">
+        <a href="../index.html" class="logo">
+            <img src="../img/isotipo.png" alt="Isotipo Cronos Festival">
+            <span>CHRONOS ALPHA GUÍA CIUDAD</span>
+        </a>
+        <nav class="navegacion">
+            <ul class="navegacion_links">
+                <li><a href="../index.html" class="enlace">Inicio</a></li>
+                <li><a href="./monumentos.html" class="enlace">Monumentos</a></li>
+                <li><a href="./restaurantes.html" class="enlace">Restaurantes</a></li>
+                <li><a href="./hoteles.html" class="enlace-activo">Hoteles</a></li>
+                <li><a href="./mapa_transporte.html" class="enlace">Mapa y Transporte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Carrusel de fotos hecho con Bootstrap -->
+    <section class="carrusel_hoteles">
+        <div id="carruselHotelPrincipal" class="carousel slide" data-bs-ride="carousel">
+            <!-- Bolitas de abajo para cambiar de foto -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carruselHotelPrincipal" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
+                <button type="button" data-bs-target="#carruselHotelPrincipal" data-bs-slide-to="1" aria-label="Foto 2"></button>
+                <button type="button" data-bs-target="#carruselHotelPrincipal" data-bs-slide-to="2" aria-label="Foto 3"></button>
             </div>
-            <p>Moderno establecimiento de <strong>cuatro estrellas</strong> situado en la zona del Fórum, a pocos minutos de la playa y bien comunicado con el centro de la ciudad. Destaca por su <strong>diseño contemporáneo</strong>, sus habitaciones luminosas con vistas al mar o a la ciudad y sus completas instalaciones, que incluyen piscina exterior, gimnasio y espacios gastronómicos.</p>
-            <a href="https://www.booking.com/hotel/es/barcelonaprincess.es.html?aid=2276456&label=msn-hYBopmrY7YByqaw82u4PwQ-79852177592416%3Atikwd-79852327695760%3Aloc-3173%3Aneo%3Amte%3Alp164751%3Adec%3Acid578312869%3Aagid1277632987677664%3Aclkid28f20f886e7819c3aa0d64a95edb6e09&sid=1043222efef96d0facf4c06567f3509d&all_sr_blocks=9103231_91462778_0_2_0&checkin=2027-06-01&checkout=2027-06-07&dest_id=-372490&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=9103231_91462778_0_2_0&hpos=1&matching_block_id=9103231_91462778_0_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=9103231_91462778_0_2_0__348244&srepoch=1797337262&srpvid=9f15841f9a46f2bb206cf921fd6c03c5&type=total&ucfs=1&" target="_blank">
-                <button type="button" class="boton">Reservar</button>
-            </a>
-        </section>
-
-        <section>
-           <h3 class="titulo-secundario">Urbany Hostel Barcelona</h3></a>
-            <div class="fotos">
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
+            <!-- Fotos del carrusel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../img/inicio/Hoteles.png" class="d-block w-100" alt="Hotel principal Barcelona Princess">
+                    <div class="carousel-caption">
+                        <h2 class="titulo-secundario">Hotel Barcelona Princess</h2>
+                        <p>Nuestro alojamiento principal junto al Parc del Fòrum</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="../img/transporte/PaseosForum.png" class="d-block w-100" alt="Entorno del Parc del Fòrum">
+                    <div class="carousel-caption">
+                        <h2 class="titulo-secundario">A pocos minutos del festival</h2>
+                        <p>Ubicación privilegiada junto al mar y al transporte público</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="../img/monumentos/SagradaFamilia.png" class="d-block w-100" alt="Barcelona cerca del hotel">
+                    <div class="carousel-caption">
+                        <h2 class="titulo-secundario">Bien conectado con la ciudad</h2>
+                        <p>Llega fácilmente a los puntos más emblemáticos de Barcelona</p>
+                    </div>
+                </div>
             </div>
-            <p>Albergue moderno situado en el distrito de Sant Martí, cerca de la estación de metro Clot y a poca distancia de la Sagrada Familia. Destaca por su ambiente internacional y juvenil, con habitaciones tanto compartidas como privadas equipadas con baño, aire acondicionado y taquillas. Además, cuenta con cocina compartida, zonas comunes, terraza con vistas a la ciudad y recepción 24 horas.</p>
-            <a href="https://www.booking.com/hotel/es/barcelona-urbany-hostel.es.html?aid=2369661&label=msn-%2A_ccyXU4_%2AXBiFj%2A3M%2Aqow-79989658705812%3Atikwd-79989834232084%3Aloc-170%3Aneo%3Amte%3Alp164751%3Adec%3Acid518941053%3Aagid1279832834469714%3Aclkid7e0ff928cc3511eee2ce9209fdc1ea59&sid=1043222efef96d0facf4c06567f3509d&all_sr_blocks=1484201_95139582_0_0_0%2C1484201_95139582_0_0_0&checkin=2027-06-01&checkout=2027-06-07&dest_id=14842&dest_type=hotel&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1484201_95139582_0_0_0%2C1484201_95139582_0_0_0&hpos=1&matching_block_id=1484201_95139582_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1484201_95139582_0_0_0__37704%2C1484201_95139582_0_0_0__37704&srepoch=1797337617&srpvid=04b62a91fe699b142f021a6d4965ce21&type=total&ucfs=1&#policies" target="_blank">
-                <button type="button" class="boton">Reservar</button>
-            </a>
-        </section> 
+            <!-- Flechas izquierda y derecha para pasar las fotos -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselHotelPrincipal" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselHotelPrincipal" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </section>
 
-        <section>
-            <h3 class="titulo-secundario">KeyBarcelona</h3></a>
-            <div class="fotos">
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
-            </div>
-            <p>Apartamentos turísticos situados principalmente en el distrito del Eixample de Barcelona, equipados con: cocina, salón, aire acondicionado y wifi gratuito. Destacan por su ubicación céntrica, cerca de lugares emblemáticos como la <strong>Sagrada Familia</strong>, <strong>Paseo de Gracia</strong> y <strong>La Pedrera</strong>, lo que los convierte en una opción cómoda para familias, grupos y estancias de varios días.</p>
-
-             <a href="https://www.booking.com/hotel/es/key-barcelona-diagonal-mar.es.html?aid=2369661&label=msn-%2A_ccyXU4_%2AXBiFj%2A3M%2Aqow-79989658705812%3Atikwd-79989834232084%3Aloc-170%3Aneo%3Amte%3Alp164751%3Adec%3Acid518941053%3Aagid1279832834469714%3Aclkid7e0ff928cc3511eee2ce9209fdc1ea59&sid=1043222efef96d0facf4c06567f3509d&checkin=2027-06-01&checkout=2027-06-07&dest_id=13891346&dest_type=hotel&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&soh=1&sr_order=popularity&srepoch=1797337690&srpvid=924ee5504a5cc870e130381bd70b097f&type=total&ucfs=1&#no_availability_msg" target="_blank">
-                <button type="button" class="boton">Reservar</button>
-            </a>
-        </section> 
-
-        <section>
-            <h3 class="titulo-secundario">Hotel Arts Barcelona</h3></a>
-            <div class="fotos">
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
-            </div>
-            <p>Uno de los hoteles de lujo más prestigiosos de la ciudad. Situado junto a la playa de la Barceloneta y el Puerto Olímpico, destaca por su moderna torre de cristal y sus impresionantes vistas al mar Mediterráneo. Ofrece habitaciones y suites exclusivas, una destacada oferta gastronómica, spa, piscinas y servicios de alta calidad, convirtiéndose en una referencia de elegancia y confort en Barcelona.</p>
-
-             <a href="https://www.booking.com/hotel/es/arts-barcelona.es.html?aid=2369661&label=msn-%2A_ccyXU4_%2AXBiFj%2A3M%2Aqow-79989658705812%3Atikwd-79989834232084%3Aloc-170%3Aneo%3Amte%3Alp164751%3Adec%3Acid518941053%3Aagid1279832834469714%3Aclkid7e0ff928cc3511eee2ce9209fdc1ea59&sid=1043222efef96d0facf4c06567f3509d&all_sr_blocks=1471329_95139427_2_2_0&checkin=2027-06-01&checkout=2027-06-07&dest_id=11590&dest_type=landmark&dist=0&group_adults=2&group_children=0&hapos=2&highlighted_blocks=1471329_95139427_2_2_0&hpos=2&matching_block_id=1471329_95139427_2_2_0&nad_cpc=0.56&nad_id=82866b1d-3932-4354-a699-3d22f3540acc_0&nad_placement=SR_MAIN&nad_track=eyJhdWN0aW9uRXBvY2giOjE3OTczMzc5NTM1MDIsImhvdGVsX2lkIjoxNDcxMywicmFuayI6MSwia29kZGlUcmFja2luZ0luZm8iOiJKdzN1U0JjZlBFK2FUY055b1RvOUJ1M2txQisxWHBTUjVoeUVTckRZZkpHTFJ1T3lGQ1ZCVVN5YlluSTdONGFxTGFHZ3Q5Vkx3QXdIb01GcWJRS3NGT0FxckRPZmRzWlljb3dXVnhVWWhZdzM3dDhleEU3dmQ3SXVtMEtnOGRGMllnSDh5TkZ2ZEI3bzRSYW9EMUxXYXpKc2pVWmpHTlpTKzhnZkZEV29Ma0lyVEZxOU8zK0JFZ3U1ZTlLWVA3M2J6eTYzT1dTL1ZHL0VocnI4cmc3Y1JTNm1GWkNvQUFsaDB4VjhQNzd3TzVCNitYRGtWOTZjZTBKa2JJZFY3R0liLzNVc2ZPbXA2M29Qa0JoM3kwZk9sbW1YUGE4NFpvMkwzYkhMblcxemEvTzJCSnVXbHRxbkJCVGcvbFBmV2N0SGRIZEprNk5zalN2aGhVc0tvWXQxNWVLTVhvUzc3WE84M051WU1mUmVvRktuMjdXeGJHaE9aQ3ZoajV0TUZyMnZjaXJNSHY4RzJNN1NOWVQyZHNrL0w3Mk1GZ20yR1JBc2RjZS9jaTJQSCtBZTVwejYxRGl0bXJobVRoZ1NXczZST0tEcUNIOXpDK0pGVzA1Q1hGUFZsaWZTbWx1a2hhcnJ2b3J3REVleWpweDh1VFNZZkZJOStJZGwwVGU2bjJ5NEtIdWx5dVVVQmJUYnNIZTRyY25NTEw4UTlRTUllN2pxOUdwbG0rRkF0WDVGM1BGdmNhQXNuQnlzL3ZaMks3Z29MTERTei9oUVIvNHZLOTZYZ1A5ZHlaazNLUzFEZStKaHBpVEozd2pFWTlLMk5uVk5Ub3hPRkZxVEE1NG1lSWQ3NU81TDBmSjZNbFRUNDI4V1dRSzliMVBRRXNJQjgvc2FpOFY3aDNUbjJIYlY1NUdvZXNUcDNhbmsyWW5JcytBam9FdVRrbXhBcDR0dXpuSUZhRXI1bVhQcC9iVWYzTm5Oc25qWWU3eSswaFR6eVc3WTdmNjVBK2ZUSnZYREtOSVRZUnUxVjdvL2d3S21nMzNmSi95VEpTbzFodVRERTdUTVdsQkoybDU3ZEp4ZHpZRDhpeWxuOHRDK2FZQmFRSmNYV21rbmRmdlB2T1NpK2MxQkFXMEVubXV4OXFyTXhHd2ZSOXhJamlZZmplcG1PRncxQTFUQ1FaVGdhWHo0SFl0L01za2o3UjBEaER3ZzNkNXZJUjJ2emF3bWVlS3k0VWhCRjZXd2ZabGU0cTdNZ2pvejBxUmNrYTdHcVgwWXhVOENtVFgyZUJpMjd5WjJGeSsvNCtZU1ROelc0MWxjWUVBSVNIbm9hRGhsZjMva3hnaElGSXZrbWRkSnR0ZlZUV3JlMVhoMnZZNWczMzJERkhOaVl5bVR2YkxZdlFXNkhhL3lkeGwrTzNYMmxmbkxsK05IbnpES1NqbE0zSGhvTDlQQ3RTOWh4Q2hHRWU3Sk1JbmMzZ0ZSWFdKSzFweFJLVDl6YzdFcWpJQThBVXJNMzFDMEwvNUcvRmlLTjk2S3ZVT3REdTNSR3hlSi9lM3Z4ZlB6UGk3RS9XU3U3RDBqdzdueDBYSGd3WFRrUnZ4TXd2Mmo1NTZ6T05JeTRsZ0F0c2RpdzE3Zk1ONkRpblU4QkVxckd0RTBwUHVwL3IyOFFxZXVFbWI1YWxzOUEyOWgza3graWZjbFo2SlYvbTNHMzU1bXl2NGorZTVWS3dYekc3enZuNFd3TjViclZwajBBK2NXL2JUenVkMUM3ZVpTR3BRTlEyYVdoZ3NaRlkzU2p1dmZNeUNpOXcxOWliMmU1WkZMeVJmKzZ6N1o3OUdYOU1iaTUxQ0dFM2NEQ3VKU3NaOXNsdUlubDErcWlMMGc5WG4xZTVsMWZFKzZzbFduc3dWU29ybE1jaFIvOFozOFdqbGtCWDA3NnhkSThYK28rZ0tZT2hKL2p4bGtPbC9LVzIwS1pOZmVPK2Y3SFExNnVnM29PK1VWZzkxclNHV0dhVWY1cDNNQzVTQlFYaW5uMWZHb2d1Sm9TSFQyN0NmaWpXVm9jVU9zR1E0M3ZCVVFVeS9lNjdyeDVKQjBKSittRHJldnU3RmZGeEtxcDR3Q25zUGFOckxMZzVFWDdtbEphbnlsQnBEZXFQRlJyOHZnY3ZDZitYaUtrTGlDUnNQK08xbm9CUzZqZDFra2ZaM1BWNTcvQXVYSTNBUHh2cUFsK29qc2tRcXoxTFJOdTYxNExoZldLT0pGR1U5L29rbk1URkQwOGVUWjNTWHFTME1RdTRGb2tDK2p6ZGtEVVhJbUJrK1BveGJWbnRCQk5pV1NKeVhZQnBGdmRtM2FYWENLak1lS0NFdmZkbG8vNElOOEdJZlJvYkcwbzROczlIZ1lyYjNLcFlCSHduZXNGSGczeTdnbkk1VTdvMU9EU3R0WUVEbVVFN2NmL0hwN0FHSTEvbWZjYUNHcXRnPT0ifQ%3D%3D&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1471329_95139427_2_2_0__446490&srepoch=1797337962&srpvid=80db904703a343540de51db82ac73548&type=total&ucfs=1&" target="_blank">
-                <button type="button" class="boton">Reservar</button>
-            </a>
-        <section>
-        <section>
-             <h3 class="titulo-secundario">Catalonia Sagrada Familia</h3></a>
-            <div class="fotos">
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
-            </div>
-            <p>Hotel moderno de cuatro estrellas cerca de la Basílica de la Sagrada Familia y bien comunicado con el centro de la ciudad mediante transporte público. Sus habitaciones destacan por su comodidad y funcionalidad, ofreciendo un ambiente agradable tanto para viajes de ocio como de negocios.<br>Dispone de piscina exterior, gimnasio, restaurante, bar y espacios para reuniones, además de servicios pensados para garantizar una estancia cómoda y práctica. Gracias a su excelente ubicación y a su amplia oferta de servicios, es una opción ideal para quienes desean explorar Barcelona disfrutando de confort, buena conectividad y una excelente relación calidad-precio.</p>
-
-            <a href="https://www.booking.com/hotel/es/cataloniaaragon.es.html?aid=2369661&label=msn-%2A_ccyXU4_%2AXBiFj%2A3M%2Aqow-79989658705812%3Atikwd-79989834232084%3Aloc-170%3Aneo%3Amte%3Alp164751%3Adec%3Acid518941053%3Aagid1279832834469714%3Aclkid7e0ff928cc3511eee2ce9209fdc1ea59&sid=1043222efef96d0facf4c06567f3509d&all_sr_blocks=9058709_195192282_0_2_0&checkin=2027-06-01&checkout=2027-06-07&dest_id=11590&dest_type=landmark&dist=0&group_adults=2&group_children=0&hapos=29&highlighted_blocks=9058709_195192282_0_2_0&hpos=4&matching_block_id=9058709_195192282_0_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=9058709_195192282_0_2_0__166540&srepoch=1797338377&srpvid=80db904703a343540de51db82ac73548&type=total&ucfs=1&" target="_blank">
-                <button type="button" class="boton">Reservar</button>
-            </a>
-        </section> 
-
-        <section>
-             <h3 class="titulo-secundario">Hotel Best 4 Barcelona</h3></a>
-            <div class="fotos">
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
-            </div>
-            <p>El Hotel Best 4 Barcelona destaca por su ubicación en el distrito tecnológico 22@, una de las zonas más dinámicas y renovadas de la ciudad. Situado a pocos minutos de la playa de Bogatell, combina el ambiente urbano y empresarial con la cercanía al mar. Su diseño moderno, sus espacios orientados tanto al viajero de negocios como al turista y su zona de spa lo convierten en una opción práctica para quienes buscan alojarse en una Barcelona menos turística y más contemporánea.</p>
-
-            <a href="https://www.booking.com/hotel/es/4-barcelona.es.html?aid=2369661&label=msn-%2A_ccyXU4_%2AXBiFj%2A3M%2Aqow-79989658705812%3Atikwd-79989834232084%3Aloc-170%3Aneo%3Amte%3Alp164751%3Adec%3Acid518941053%3Aagid1279832834469714%3Aclkid7e0ff928cc3511eee2ce9209fdc1ea59&sid=1043222efef96d0facf4c06567f3509d&all_sr_blocks=18905702_88203330_0_34_0_342048&checkin=2027-06-01&checkout=2027-06-07&dest_id=11590&dest_type=landmark&dist=0&group_adults=2&group_children=0&hapos=31&highlighted_blocks=18905702_88203330_0_34_0_342048&hpos=6&matching_block_id=18905702_88203330_0_34_0_342048&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=18905702_88203330_0_34_0_342048_181188&srepoch=1797338377&srpvid=80db904703a343540de51db82ac73548&type=total&ucfs=1&" target="_blank">
-                <button type="button" class="boton">Reservar</button>
-            </a>
-        </section> 
-        
-        <section>
-             <h3 class="titulo-secundario">Hostal Operaramblas</h3></a>
-            <div class="fotos">
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
-            </div>
-            <p>El Hostal Operaramblas destaca por su ubicación privilegiada en pleno corazón de Barcelona, a pocos pasos de Las Ramblas y del Gran Teatre del Liceu. Su propuesta se centra en ofrecer un alojamiento moderno, funcional y bien conectado, ideal para quienes desean explorar a pie el casco histórico de la ciudad. Gracias a su cercanía a lugares emblemáticos como el Barrio Gótico, el Mercado de la Boquería y la Plaza de Cataluña, es una opción perfecta para viajeros que buscan comodidad y una auténtica experiencia urbana en el centro de Barcelona.</p>
-
-            <a href="https://www.booking.com/hotel/es/hostal-opera.es.html?aid=2369661&label=msn-%2A_ccyXU4_%2AXBiFj%2A3M%2Aqow-79989658705812%3Atikwd-79989834232084%3Aloc-170%3Aneo%3Amte%3Alp164751%3Adec%3Acid518941053%3Aagid1279832834469714%3Aclkid7e0ff928cc3511eee2ce9209fdc1ea59&sid=1043222efef96d0facf4c06567f3509d&all_sr_blocks=1947005_429724540_0_0_0&checkin=2027-06-01&checkout=2027-06-07&dest_id=173&dest_type=district&dist=0&group_adults=2&group_children=0&hapos=3&highlighted_blocks=1947005_429724540_0_0_0&hpos=3&matching_block_id=1947005_429724540_0_0_0&nflt=class%3D2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1947005_429724540_0_0_0__129215&srepoch=1797339141&srpvid=b4e3f01ccb291d6ab45860872ec96950&type=total&ucfs=1&" target="_blank">
-                <button type="button" class="boton">Reservar</button>
-            </a>
-        </section> 
+    <!-- Título y subtítulo de la página -->
+    <div class="cabecera_hoteles">
+        <h1 class="titulo-principal">Hoteles y Alojamiento</h1>
+        <p>Selección de lugares donde dormir durante el Cronos Festival en Barcelona.</p>
     </div>
 
+    <!-- Contenedor con la barra lateral de filtros y la lista de hoteles -->
+    <div class="contenedor_hoteles">
+        <!-- Barra lateral fija con los filtros -->
+        <aside class="sidebar_hoteles">
+            <h2 class="titulo-terciario">Filtros</h2>
+
+            <!-- Filtros por precio -->
+            <div class="grupo_filtros">
+                <h3><strong>Precio por noche</strong></h3>
+                <ul class="filtros_lista">
+                    <li><a href="#urbany" class="enlace">Económico</a></li>
+                    <li><a href="#catalonia" class="enlace">Medio</a></li>
+                    <li><a href="#princess" class="enlace">Alto</a></li>
+                </ul>
+            </div>
+
+            <!-- Filtros por estrellas -->
+            <div class="grupo_filtros">
+                <h3><strong>Estrellas</strong></h3>
+                <ul class="filtros_lista">
+                    <li><a href="#arts" class="enlace">5 estrellas</a></li>
+                    <li><a href="#princess" class="enlace">4 estrellas</a></li>
+                    <li><a href="#best4" class="enlace">3 estrellas</a></li>
+                    <li><a href="#operaramblas" class="enlace">Hostales y apartamentos</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Lista con todos los hoteles uno debajo del otro -->
+        <main class="lista_hoteles">
+            <!-- Hotel Barcelona Princess -->
+            <section id="princess" class="tarjeta_hotel">
+                <h2 class="titulo-secundario">Barcelona Princess</h2>
+                <div class="tarjeta_hotel_img">
+                    <img src="../img/inicio/Hoteles.png" alt="Hotel Barcelona Princess">
+                </div>
+                <p>Moderno establecimiento de <strong>cuatro estrellas</strong> situado en la zona del Fórum, a pocos minutos de la playa y bien comunicado con el centro de la ciudad. Destaca por su <strong>diseño contemporáneo</strong>, sus habitaciones luminosas con vistas al mar o a la ciudad y sus completas instalaciones, que incluyen piscina exterior, gimnasio y espacios gastronómicos.</p>
+                <a href="https://www.booking.com/hotel/es/barcelonaprincess.es.html" target="_blank" class="boton">Reservar</a>
+            </section>
+
+            <!-- Urbany Hostel Barcelona -->
+            <section id="urbany" class="tarjeta_hotel">
+                <h2 class="titulo-secundario">Urbany Hostel Barcelona</h2>
+                <div class="tarjeta_hotel_img">
+                    <img src="../img/inicio/Hoteles.png" alt="Urbany Hostel Barcelona">
+                </div>
+                <p>Albergue moderno situado en el distrito de Sant Martí, cerca de la estación de metro Clot y a poca distancia de la Sagrada Familia. Destaca por su ambiente internacional y juvenil, con habitaciones tanto compartidas como privadas equipadas con baño, aire acondicionado y taquillas. Además, cuenta con cocina compartida, zonas comunes, terraza con vistas a la ciudad y recepción 24 horas.</p>
+                <a href="https://www.booking.com/hotel/es/barcelona-urbany-hostel.es.html" target="_blank" class="boton">Reservar</a>
+            </section>
+
+            <!-- KeyBarcelona -->
+            <section id="keybarcelona" class="tarjeta_hotel">
+                <h2 class="titulo-secundario">KeyBarcelona</h2>
+                <div class="tarjeta_hotel_img">
+                    <img src="../img/inicio/Hoteles.png" alt="Apartamentos KeyBarcelona">
+                </div>
+                <p>Apartamentos turísticos situados principalmente en el distrito del Eixample de Barcelona, equipados con cocina, salón, aire acondicionado y wifi gratuito. Destacan por su ubicación céntrica, cerca de lugares emblemáticos como la <strong>Sagrada Familia</strong>, <strong>Paseo de Gracia</strong> y <strong>La Pedrera</strong>, lo que los convierte en una opción cómoda para familias, grupos y estancias de varios días.</p>
+                <a href="https://www.booking.com/hotel/es/key-barcelona-diagonal-mar.es.html" target="_blank" class="boton">Reservar</a>
+            </section>
+
+            <!-- Hotel Arts Barcelona -->
+            <section id="arts" class="tarjeta_hotel">
+                <h2 class="titulo-secundario">Hotel Arts Barcelona</h2>
+                <div class="tarjeta_hotel_img">
+                    <img src="../img/inicio/Hoteles.png" alt="Hotel Arts Barcelona">
+                </div>
+                <p>Uno de los hoteles de lujo más prestigiosos de la ciudad. Situado junto a la playa de la Barceloneta y el Puerto Olímpico, destaca por su moderna torre de cristal y sus impresionantes vistas al mar Mediterráneo. Ofrece habitaciones y suites exclusivas, una destacada oferta gastronómica, spa, piscinas y servicios de alta calidad, convirtiéndose en una referencia de elegancia y confort en Barcelona.</p>
+                <a href="https://www.booking.com/hotel/es/arts-barcelona.es.html" target="_blank" class="boton">Reservar</a>
+            </section>
+
+            <!-- Catalonia Sagrada Familia -->
+            <section id="catalonia" class="tarjeta_hotel">
+                <h2 class="titulo-secundario">Catalonia Sagrada Familia</h2>
+                <div class="tarjeta_hotel_img">
+                    <img src="../img/inicio/Hoteles.png" alt="Hotel Catalonia Sagrada Familia">
+                </div>
+                <p>Hotel moderno de cuatro estrellas cerca de la Basílica de la Sagrada Familia y bien comunicado con el centro de la ciudad mediante transporte público. Sus habitaciones destacan por su comodidad y funcionalidad, ofreciendo un ambiente agradable tanto para viajes de ocio como de negocios. Dispone de piscina exterior, gimnasio, restaurante, bar y espacios para reuniones.</p>
+                <a href="https://www.booking.com/hotel/es/cataloniaaragon.es.html" target="_blank" class="boton">Reservar</a>
+            </section>
+
+            <!-- Hotel Best 4 Barcelona -->
+            <section id="best4" class="tarjeta_hotel">
+                <h2 class="titulo-secundario">Hotel Best 4 Barcelona</h2>
+                <div class="tarjeta_hotel_img">
+                    <img src="../img/inicio/Hoteles.png" alt="Hotel Best 4 Barcelona">
+                </div>
+                <p>El Hotel Best 4 Barcelona destaca por su ubicación en el distrito tecnológico 22@, una de las zonas más dinámicas y renovadas de la ciudad. Situado a pocos minutos de la playa de Bogatell, combina el ambiente urbano y empresarial con la cercanía al mar. Su diseño moderno, sus espacios orientados tanto al viajero de negocios como al turista y su zona de spa lo convierten en una opción práctica.</p>
+                <a href="https://www.booking.com/hotel/es/4-barcelona.es.html" target="_blank" class="boton">Reservar</a>
+            </section>
+
+            <!-- Hostal Operaramblas -->
+            <section id="operaramblas" class="tarjeta_hotel">
+                <h2 class="titulo-secundario">Hostal Operaramblas</h2>
+                <div class="tarjeta_hotel_img">
+                    <img src="../img/inicio/Hoteles.png" alt="Hostal Operaramblas">
+                </div>
+                <p>El Hostal Operaramblas destaca por su ubicación privilegiada en pleno corazón de Barcelona, a pocos pasos de Las Ramblas y del Gran Teatre del Liceu. Su propuesta se centra en ofrecer un alojamiento moderno, funcional y bien conectado, ideal para quienes desean explorar a pie el casco histórico de la ciudad y lugares como el Barrio Gótico o el Mercado de la Boquería.</p>
+                <a href="https://www.booking.com/hotel/es/hostal-opera.es.html" target="_blank" class="boton">Reservar</a>
+            </section>
+        </main>
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <p>CHRONOS ALPHA FESTIVAL &copy; 2026 - CHRONOS ALPHA FESTIVAL</p> <!-- &copy; es el símbolo de copyright -->
+    </footer>
+
+    <!-- Script de Bootstrap para que funcione el carrusel -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
